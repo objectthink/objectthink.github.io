@@ -1,13 +1,44 @@
----
-layout: default
-title: 404 - Page not found
-permalink: /404.html
----
-
-<div class="text-center">
-  <h1>Whoops, this page doesn't exist.</h1>
-  <h1>Move along. (404 error)</h1>
-  <br/>
-
-  <img src="{{ 'assets/img/404-southpark.jpg' | relative_url }}" alt="Not found" />
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>404 · objectthink</title>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0e14">
+<style>
+  :root {
+    --bg: #0b0e14; --bg2: #10141c; --bg3: #161b26; --line: #232b3a;
+    --text: #dce3ee; --muted: #8a94a7; --faint: #5b6577; --accent: #45e0a2;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--bg); color: var(--text); font-family: var(--sans); }
+  .terminal { background: var(--bg2); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; max-width: 560px; width: calc(100% - 48px); box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+  .bar { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--bg3); border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--faint); }
+  .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .r { background: #ff5f57; } .y { background: #febc2e; } .g { background: #28c840; }
+  .bar .t { margin-left: 8px; }
+  .body { padding: 40px 32px 44px; font-family: var(--mono); }
+  .cmd { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+  .cmd .d { color: var(--accent); }
+  h1 { font-size: clamp(28px, 6vw, 40px); margin: 0 0 10px; font-weight: 700; }
+  h1 .c { color: var(--accent); }
+  p { color: var(--muted); margin: 0 0 26px; font-size: 14px; }
+  a.home { display: inline-block; font-family: var(--mono); font-size: 13px; background: var(--accent); color: #06231a; font-weight: 700; padding: 10px 18px; border-radius: 8px; text-decoration: none; }
+  a.home:hover { background: #5ceab0; }
+</style>
+</head>
+<body>
+<div class="terminal">
+  <div class="bar" aria-hidden="true"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="t">stephen@objectthink: ~</span></div>
+  <div class="body">
+    <p class="cmd"><span class="d">$</span> ls /requested-page</p>
+    <h1>ls: <span class="c">cannot access</span> — 404</h1>
+    <p>that page does not exist (or has moved). the good stuff is on the homepage.</p>
+    <a class="home" href="/">cd ~ &nbsp;↩</a>
+  </div>
 </div>
+</body>
+</html>
